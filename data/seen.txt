@@ -2,3 +2,4 @@
 # Maintained automatically — the watcher never proposes these again.
 arxiv:2611.17497  # 2026-11-24 The radical pair mechanism can generate nuclear-spin entanglement
 arxiv:2611.21293  # 2026-11-24 Radiofrequency disorientation in migratory birds: radical pairs or a separate sensory syst
+10.1039/d6sc06875h  # 2026-11-29 Electron-transfer chain length governs function in photosystem I-platinum nanoparticle bio
