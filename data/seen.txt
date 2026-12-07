@@ -4,3 +4,4 @@ arxiv:2611.17497  # 2026-11-24 The radical pair mechanism can generate nuclear-s
 arxiv:2611.21293  # 2026-11-24 Radiofrequency disorientation in migratory birds: radical pairs or a separate sensory syst
 10.1039/d6sc06875h  # 2026-11-29 Electron-transfer chain length governs function in photosystem I-platinum nanoparticle bio
 10.1002/anie.3151094  # 2026-11-30 Upstream Spin Control of Singlet Oxygen Generation Through Radical Pair Dynamics
+arxiv:2612.07508  # 2026-12-07 Sensing Life Beyond the Classical Limit: Quantum Biotechnology from Cell to Clinic
