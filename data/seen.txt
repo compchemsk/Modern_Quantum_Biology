@@ -11,3 +11,4 @@ arxiv:2612.07508  # 2026-12-07 Sensing Life Beyond the Classical Limit: Quantum 
 arxiv:2612.22077  # 2026-12-15 Generalized Bloch Dynamics of Dissipative Two-Level Systems in Molecular and Condensed Mat
 arxiv:2612.25583  # 2026-12-17 Coherent spin control of an engineered fluorescent protein at room temperature
 10.64898/2026.12.14.774014  # 2026-12-18 A magnetic window for mitochondrial superoxide: where flavin radical pairs respond, and ho
+10.64898/2026.12.11.772416  # 2026-12-19 Functional Evidence of Human Magnetoreception: An Implicit Multisensory Approach
